@@ -1,4 +1,4 @@
-![](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)# Casos de Uso
+# Casos de Uso
 
 ##  Descrição dos Atores
 
@@ -11,4 +11,4 @@ Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira
 ### Aluno
 Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira de filiado gerada pelo sistema.
 
-https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG
+https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)
