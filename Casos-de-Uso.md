@@ -1,4 +1,4 @@
-### Descrição dos Atores
+# Descrição dos Atores
 
 ## Secretário
 Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. 
