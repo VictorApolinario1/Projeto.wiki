@@ -11,4 +11,7 @@ Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira
 ### Aluno
 Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira de filiado gerada pelo sistema.
 
+## Casos de Uso
+* E1 - Adicionar Aluno
+
 ![](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)
