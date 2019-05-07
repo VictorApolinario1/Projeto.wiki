@@ -2,13 +2,13 @@
 
 ##  Descrição dos Atores
 
-**Secretário**
+### Secretário
 Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. 
 
-**Professor**
+### Professor
 Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira de filiado gerada pelo sistema. 
 
-**Aluno** 
+### Aluno
 Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira de filiado gerada pelo sistema.
 
 https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG
