@@ -22,4 +22,6 @@
 
 ###2.8 Administrador Esse domínio diz respeito a um tipo especial de Utilizador que faz o controle dos blogs e das publicações. Se relaciona com blog, um administrador gerencia vários blogs; e com publicação, um administrador gerencia várias publicações.
 
-##3. Diagrama de domínio 
+##3. Diagrama de domínio <br>
+
+![](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20de%20Dom%EDnio.png)
