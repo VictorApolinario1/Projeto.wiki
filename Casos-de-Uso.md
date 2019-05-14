@@ -13,7 +13,8 @@ Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira
 
 ## Casos de Uso
 
-<a href="https://github.com/VictorApolinario1/Projeto/wiki/E1---Adicionar-Aluno">E1- Adicionar Aluno</a>
+<a href="https://github.com/VictorApolinario1/Projeto/wiki/E1---Adicionar-Aluno">E1 - Adicionar Aluno</a> <br>
+<a href="https://github.com/VictorApolinario1/Projeto/wiki/E2---Buscar-Aluno">E2 - Buscar Aluno</a>
 
 
 ![](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)
