@@ -22,6 +22,6 @@ Informa seus dados para que o Secretário possa cadastrá-lo e recebe a carteira
 <li><a href="https://github.com/VictorApolinario1/Projeto/wiki/E7-Adicionar-Entidade">E7 - Adicionar Entidade</a></li>
 <li><a href="https://github.com/VictorApolinario1/Projeto/wiki/E8-Buscar-Entidade">E8 - Buscar Entidade</a></li>
 <li><a href="https://github.com/VictorApolinario1/Projeto/wiki/E9-Atualizar-Entidade">E9 - Atualizar Entidade</a></li>
-</ul>
-<br>
+</ul><br>
+
 ![](https://github.com/Prof-Calebe/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)
